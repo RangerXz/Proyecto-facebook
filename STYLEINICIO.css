@@ -1,0 +1,411 @@
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    background-color: #f0f2f5;
+    color: #1c1e21;
+}
+
+a { color: inherit; text-decoration: none; }
+
+input {
+    font-family: inherit;
+    border: none;
+    outline: none;
+}
+
+.linea { height: 1px; background-color: #dddfe2; margin: 17px 8px; }
+
+.tarjeta { background-color: white; border-radius: 8px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1); }
+
+
+/* Imágenes de perfil, historias y publicaciones. */
+.foto-maria { background: #4f9d83 url("./download (24).png") center / cover; }
+.foto-carlos { background: #3d85c6 url("./Johnny Sliver Hand - Cyberpunk 2077.png") center / cover; }
+.foto-laura { background: #8a5cc2 url("./download (22).png") center / cover; }
+.foto-jose { background: #d9972b url("./Perfect Face - Jordan Barrett.png") center / cover; }
+.foto-elena { background: #d9643a url("./download (23) (1).png") center / cover; }
+.foto-luis { background: #2c6e8f url("./download (23).png") center / cover; }
+
+.foto-escritorio { background: #3b4a63 url(imagenes/workspace.jpg) center / cover; }
+.foto-montanas { background: #4a6c82 url(imagenes/mountains.jpg) center / cover; }
+.foto-publicacion-luis {
+    background: url("./Coolly Leaning Beside a Porsche.png") center / cover;
+    background-position: center 15%;
+}
+.foto-publicacion-laura { background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png") center / cover; }
+.foto-publicacion-maria { background: url("./Panam Palmer & V from Cyberpunk to GTAVI.png") center / cover; }
+
+.fondo-montanas { background: #4a6c82 url(imagenes/mountains.jpg) center / cover; }
+.fondo-atardecer { background: url("./Panam Palmer & V from Cyberpunk to GTAVI.png") center / cover; }
+.fondo-lago { background: #2f6690 url(imagenes/lake.jpg) center / cover; }
+.historia-laura { background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png") center / cover; }
+.historia-luis { background-image: url("./Coolly Leaning Beside a Porsche.png"); background-position: center 15%; }
+.historia-carlos { background-image: url("./rockstar.png"); }
+
+
+/* Tamaños de avatar usados en contactos, historias y comentarios. */
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.avatar-contacto { width: 33px; height: 33px; }
+
+
+/* Logo, buscador, navegación y botones de la parte superior. */
+.topbar {
+    height: 64px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.topbar-izq { display: flex; align-items: center; gap: 10px; }
+
+.logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #1877f2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.logo img { width: 42px; height: 42px; object-fit: cover; }
+
+.buscador {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 40px;
+    padding: 0 12px;
+    border-radius: 24px;
+    background-color: #f0f2f5;
+}
+
+.buscador input { width: 186px; background: none; font-size: 13px; }
+
+.icono-inline {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.icono-busqueda {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    vertical-align: middle;
+}
+
+.menu-principal {
+    display: flex;
+    gap: 8px;
+    width: 570px;
+    height: 100%;
+}
+
+.menu-principal a {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    border-radius: 6px 6px 0 0;
+    filter: grayscale(1);
+}
+
+.menu-principal a:hover { background-color: #f0f2f5; }
+
+.menu-principal a.activo { filter: none; border-bottom: 3px solid #1877f2; }
+
+.icono-menu { width: 26px; height: 26px; object-fit: contain; }
+
+.menu-principal a.activo .icono-menu {
+    filter: invert(32%) sepia(92%) saturate(1834%) hue-rotate(202deg) brightness(96%) contrast(96%);
+}
+
+/* Distribución de las tres columnas en pantallas grandes. */
+.pagina {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 27px 24px 0 16px;
+}
+
+.columna-izq { width: 260px; position: sticky; top: 90px; align-self: flex-start; }
+
+.columna-centro { width: 610px; padding-bottom: 35px; }
+
+.columna-der { width: 290px; position: sticky; top: 87px; align-self: flex-start; }
+
+
+/* Enlaces y accesos directos de la columna izquierda. */
+.fila-menu {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 49px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.fila-menu:hover { background-color: #e4e6eb; }
+
+.icono { width: 36px; font-size: 24px; text-align: center; }
+
+.icono img { width: 30px; height: 30px; object-fit: contain; }
+
+.icono-gris {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #e4e6eb;
+    font-size: 20px;
+    text-align: center;
+    line-height: 30px;
+}
+
+.titulo-gris {
+    font-size: 15px;
+    font-weight: 600;
+    color: #65676b;
+    margin: 0 10px 9px 10px;
+}
+
+.mini-foto { width: 36px; height: 36px; border-radius: 7px; }
+
+.pie-pagina {
+    font-size: 11px;
+    line-height: 1.8;
+    color: #65676b;
+    margin: 30px 10px;
+}
+
+
+/* Historias, editor de publicaciones y contenido del muro. */
+.encabezado { margin-bottom: 22px; }
+
+.encabezado h1 { font-size: 25px; }
+
+
+/* Tarjetas de historias y sus nombres. */
+.historias { display: flex; gap: 9px; margin-bottom: 23px; }
+
+.historia {
+    flex: 1;
+    display: block;
+    height: 195px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+}
+
+.historia:hover { transform: translateY(-3px); }
+
+.historia::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(transparent 40%, rgba(0, 0, 0, 0.75));
+}
+
+.historia-avatar {
+    position: absolute;
+    top: 11px;
+    left: 10px;
+    z-index: 2;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 3px solid #1877f2;
+}
+
+.historia-nombre {
+    position: absolute;
+    bottom: 12px;
+    left: 10px;
+    right: 8px;
+    z-index: 2;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Filtro de orden para el muro. */
+.filtro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 19px 2px 12px 2px;
+    color: #65676b;
+}
+
+.filtro h2 { font-size: 13px; }
+
+.filtro span { font-size: 11px; }
+
+
+/* Autor, texto e imagen de cada publicación. */
+.publicacion { margin-bottom: 20px; overflow: hidden; }
+
+.publicacion-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 15px 17px 0 17px;
+}
+
+.publicacion-cabecera h3 { font-size: 14px; margin-bottom: 3px; }
+
+.hora { font-size: 11px; color: #65676b; }
+
+.puntos {
+    margin-left: auto;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: #65676b;
+    font-size: 20px;
+    text-align: center;
+    line-height: 32px;
+}
+
+.puntos:hover { background-color: #f0f2f5; }
+
+.publicacion-texto {
+    white-space: pre-line;
+    font-size: 13px;
+    line-height: 1.7;
+    padding: 12px 17px 14px 17px;
+}
+
+.publicacion-imagen { width: 100%; height: 360px; }
+
+/* Grupos sugeridos, cumpleaños y lista de contactos. */
+.titulo-seccion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 29px;
+    margin-bottom: 9px;
+}
+
+.titulo-seccion h2 { font-size: 14px; color: #65676b; }
+
+.puntos-chicos {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    color: #65676b;
+    text-align: center;
+    line-height: 30px;
+}
+
+.puntos-chicos:hover { background-color: #e4e6eb; }
+
+.grupo {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin-top: 13px;
+}
+
+.grupo-portada { width: 100%; height: 112px; }
+
+.grupo-info { padding: 12px; }
+
+.grupo-info h3 { font-size: 13px; }
+
+.grupo-info p {
+    font-size: 10px;
+    line-height: 1.5;
+    color: #65676b;
+    margin-top: 4px;
+}
+
+.boton-unirse {
+    display: block;
+    height: 33px;
+    margin-top: 12px;
+    border-radius: 6px;
+    background-color: #e7f3ff;
+    color: #1877f2;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 33px;
+}
+
+.boton-unirse:hover { background-color: #d6e9fd; }
+
+.cumple {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 0 3px 0;
+}
+
+.icono-cumple {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.cumple p { font-size: 12px; line-height: 1.6; }
+
+.contacto {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    height: 48px;
+    padding: 6px 5px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contacto:hover { background-color: #e4e6eb; }
+
+.en-linea {
+    position: relative;
+    display: block;
+    width: 33px;
+    height: 33px;
+}
+
+.en-linea i {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 10px;
+    height: 10px;
+    border: 2px solid #f0f2f5;
+    border-radius: 50%;
+    background-color: #31a24c;
+}
