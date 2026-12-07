@@ -9,6 +9,13 @@
     --verde: #35c46a;
     --verde-hover: #279b50;
     --verde-suave: #1d3b29;
+    --rosa: #f27cab;
+    --rosa-suave: #422333;
+    --amarillo: #f5ca45;
+    --amarillo-suave: #403719;
+    --filtro-verde: invert(61%) sepia(69%) saturate(493%) hue-rotate(83deg) brightness(94%) contrast(91%);
+    --filtro-rosa: invert(68%) sepia(37%) saturate(758%) hue-rotate(290deg) brightness(101%) contrast(94%);
+    --filtro-amarillo: invert(79%) sepia(77%) saturate(510%) hue-rotate(3deg) brightness(101%) contrast(97%);
 }
 
 *{
@@ -121,7 +128,7 @@ input {
     height: 18px;
     object-fit: contain;
     flex-shrink: 0;
-    filter: brightness(0) invert(0.78);
+    filter: var(--filtro-verde);
 }
 
 .icono-busqueda {
@@ -129,7 +136,7 @@ input {
     height: 16px;
     object-fit: contain;
     vertical-align: middle;
-    filter: brightness(0) invert(0.78);
+    filter: var(--filtro-amarillo);
 }
 
 .menu-principal {
@@ -149,7 +156,7 @@ input {
     justify-content: center;
     font-size: 24px;
     border-radius: 6px 6px 0 0;
-    filter: brightness(0) invert(0.78);
+    filter: none;
 }
 
 .menu-principal a:hover { background-color: var(--superficie-hover); }
@@ -158,9 +165,11 @@ input {
 
 .icono-menu { width: 26px; height: 26px; object-fit: contain; }
 
-.menu-principal a.activo .icono-menu {
-    filter: invert(61%) sepia(69%) saturate(493%) hue-rotate(83deg) brightness(94%) contrast(91%);
-}
+.menu-principal a:nth-child(1) .icono-menu { filter: var(--filtro-verde); }
+.menu-principal a:nth-child(2) .icono-menu { filter: var(--filtro-rosa); }
+.menu-principal a:nth-child(3) .icono-menu { filter: var(--filtro-amarillo); }
+.menu-principal a:nth-child(4) .icono-menu { filter: var(--filtro-verde); }
+.menu-principal a:nth-child(5) .icono-menu { filter: var(--filtro-rosa); }
 
 /* Distribución de las tres columnas en pantallas grandes. */
 .pagina {
@@ -194,7 +203,13 @@ input {
 
 .icono { width: 36px; font-size: 24px; text-align: center; }
 
-.icono img { width: 30px; height: 30px; object-fit: contain; }
+.icono img { width: 30px; height: 30px; object-fit: contain; filter: var(--filtro-verde); }
+
+.columna-izq > nav:first-child .fila-menu:nth-child(3n + 1) { color: var(--verde); }
+.columna-izq > nav:first-child .fila-menu:nth-child(3n + 2) { color: var(--rosa); }
+.columna-izq > nav:first-child .fila-menu:nth-child(3n) { color: var(--amarillo); }
+.columna-izq > nav:first-child .fila-menu:nth-child(3n + 2) .icono img { filter: var(--filtro-rosa); }
+.columna-izq > nav:first-child .fila-menu:nth-child(3n) .icono img { filter: var(--filtro-amarillo); }
 
 .icono-gris {
     width: 34px;
@@ -209,7 +224,7 @@ input {
 .titulo-gris {
     font-size: 15px;
     font-weight: 600;
-    color: var(--texto-secundario);
+    color: var(--rosa);
     margin: 0 10px 9px 10px;
 }
 
@@ -226,7 +241,7 @@ input {
 /* Historias, editor de publicaciones y contenido del muro. */
 .encabezado { margin-bottom: 22px; }
 
-.encabezado h1 { font-size: 25px; }
+.encabezado h1 { font-size: 25px; color: var(--verde); }
 
 
 /* Tarjetas de historias y sus nombres. */
@@ -266,6 +281,9 @@ input {
     border: 3px solid var(--verde);
 }
 
+.historia:nth-child(even) .historia-avatar { border-color: var(--rosa); }
+.historia:nth-child(3) .historia-avatar { border-color: var(--amarillo); }
+
 .historia-nombre {
     position: absolute;
     bottom: 12px;
@@ -286,9 +304,10 @@ input {
     color: var(--texto-secundario);
 }
 
-.filtro h2 { font-size: 13px; }
+.filtro h2 { font-size: 13px; color: var(--amarillo); }
 
 .filtro span { font-size: 11px; }
+.filtro .chevron { color: var(--rosa); }
 
 
 /* Autor, texto e imagen de cada publicación. */
@@ -301,7 +320,7 @@ input {
     padding: 15px 17px 0 17px;
 }
 
-.publicacion-cabecera h3 { font-size: 14px; margin-bottom: 3px; }
+.publicacion-cabecera h3 { font-size: 14px; margin-bottom: 3px; color: var(--rosa); }
 
 .hora { font-size: 11px; color: var(--texto-secundario); }
 
@@ -336,7 +355,7 @@ input {
     margin-bottom: 9px;
 }
 
-.titulo-seccion h2 { font-size: 14px; color: var(--texto-secundario); }
+.titulo-seccion h2 { font-size: 14px; color: var(--amarillo); }
 
 .puntos-chicos {
     display: inline-block;
@@ -362,7 +381,7 @@ input {
 
 .grupo-info { padding: 12px; }
 
-.grupo-info h3 { font-size: 13px; }
+.grupo-info h3 { font-size: 13px; color: var(--verde); }
 
 .grupo-info p {
     font-size: 10px;
@@ -390,7 +409,9 @@ input {
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 8px 0 3px 0;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: var(--amarillo-suave);
 }
 
 .icono-cumple {
@@ -398,9 +419,11 @@ input {
     height: 34px;
     object-fit: contain;
     flex-shrink: 0;
+    filter: var(--filtro-amarillo);
 }
 
 .cumple p { font-size: 12px; line-height: 1.6; }
+.cumple strong { color: var(--amarillo); }
 
 .contacto {
     display: flex;
