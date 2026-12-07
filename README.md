@@ -12,4 +12,4 @@ Aqui se estara subiendo el trabajo, ya yo hice el inicio
 
 
  Carlos A:
-Actualizacion 0.3  del proyecto, realize cambios del diseño, y cambie la paleta de colores e agregue iconos nuevos. 
+Actualizacion 0.4  cambie el diseño de la pagina, los iconos solamente son negros, y las letras estan de la paleta que elegimos tambien agregue al final del menu el perfil sin funcionalidad. 
