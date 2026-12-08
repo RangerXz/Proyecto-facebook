@@ -1,0 +1,667 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    background-color: #101512;
+    color: #e8f1eb;
+}
+
+a { color: inherit; text-decoration: none; }
+
+input { font-family: inherit; border: none; outline: none; }
+
+.linea, .separador {
+    height: 1px;
+    margin: 17px 8px;
+    background-color: #343e37;
+}
+
+.tarjeta {
+    background-color: #1a211c;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.foto-maria { background: #397c55 url("./download (24).png") center / cover; }
+
+.foto-carlos {
+    background: #356b48 url("./Johnny Sliver Hand - Cyberpunk 2077.png")
+        center / cover;
+}
+
+.foto-laura { background: #526b55 url("./download (22).png") center / cover; }
+
+.foto-jose {
+    background: #718047 url("./Perfect Face - Jordan Barrett.png")
+        center / cover;
+}
+
+.foto-elena { background: #517247 url("./download (23) (1).png") center / cover; }
+.foto-luis { background: #386e4d url("./download (23).png") center / cover; }
+
+.foto-escritorio {
+    background: #35493a
+        url("./icognito.png") center / cover;
+}
+.foto-montanas {
+    background: #345443
+        url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+        center / cover;
+}
+
+.foto-publicacion-luis {
+    background: url("./Coolly Leaning Beside a Porsche.png") center / cover;
+    background-position: center 15%;
+}
+
+.foto-publicacion-laura {
+    background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+        center / cover;
+}
+
+.foto-publicacion-maria {
+    background: url("./Panam Palmer & V from Cyberpunk to GTAVI.png")
+        center / cover;
+}
+
+.fondo-montanas {
+    background: #345443
+        url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+        center / cover;
+}
+
+.fondo-atardecer {
+    background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+        center / cover;
+}
+
+.fondo-urbano {
+    background: #31583e
+        url("./Panam Palmer & V from Cyberpunk to GTAVI.png") center / cover;
+}
+
+.historia-laura {
+    background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+        center / cover;
+}
+
+.fondo-jose {
+    background: #718047 url("./Perfect Face - Jordan Barrett.png") center / cover;
+}
+
+.fondo-elena {
+    background: #517247 url("./download (23) (1).png") center / cover;
+}
+
+.historia-luis {
+    background-image: url("./Coolly Leaning Beside a Porsche.png");
+    background-position: center 15%;
+}
+
+.historia-carlos {
+    background-image: url("./rockstar.png");
+}
+
+.avatar {
+    width: 40px; height: 40px; border-radius: 50%;
+    flex-shrink: 0; display: block;
+}
+
+.avatar-contacto { width: 33px; height: 33px; }
+
+.topbar {
+    height: 64px;
+    background-color: #1a211c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.topbar-izq { display: flex; align-items: center; gap: 10px; }
+
+.logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #35c46a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.logo img {
+    width: 42px; height: 42px;
+    object-fit: cover; filter: brightness(0) invert(1);
+}
+
+.buscador {
+    display: flex;
+    align-items: center;
+    gap: 8px; height: 40px; padding: 0 12px;
+    border-radius: 24px;
+    background-color: #26332a;
+}
+
+.buscador input { width: 186px; background: none; font-size: 13px; color: #e8f1eb; }
+
+.icono-png {
+    display: block;
+    background-color: currentColor;
+    -webkit-mask: var(--icono) center / contain no-repeat;
+    mask: var(--icono) center / contain no-repeat;
+}
+
+.icono-inicio { --icono: url("./home.png"); }
+.icono-amigos { --icono: url("./group-of-three-men-standing-side-by-side-hugging-each-other.png"); }
+.icono-video { --icono: url("./movie-clapper-open_83519.png"); }
+.icono-marketplace { --icono: url("./marketplace.png"); }
+.icono-notificaciones { --icono: url("./notification.png"); }
+.icono-publicar { --icono: url("./add-post.png"); }
+.icono-grupos { --icono: url("./crowd-of-users.png"); }
+.icono-eventos, .icono-regalo { --icono: url("./gift-box-with-a-bow.png"); }
+.icono-paginas { --icono: url("./movie-clapper-open_83519.png"); }
+.icono-calendario { --icono: url("./election-event-on-a-calendar-with-star-symbol_48732.png"); }
+.icono-configuracion { --icono: url("./settings.png"); }
+.icono-buscar { --icono: url("./search.png"); }
+
+.icono-inline {
+    width: 18px; height: 18px;
+    flex-shrink: 0;
+}
+
+.icono-busqueda {
+    width: 16px; height: 16px;
+}
+
+.menu-principal {
+    display: flex; gap: 8px;
+    width: 570px; height: 100%;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.menu-principal a {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px; border-radius: 6px 6px 0 0;
+    color: #35c46a;
+}
+
+.menu-principal a:hover { background-color: #26332a; }
+
+.menu-principal a.activo { border-bottom: 3px solid #35c46a; }
+
+.icono-menu { width: 26px; height: 26px; }
+
+.perfil-superior {
+    display: block;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.perfil-superior img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.perfil-superior:hover { background-color: #35463a; }
+
+.pagina {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    width: 1256px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 27px 24px 0 16px;
+}
+
+.columna-izq { width: 260px; position: sticky; top: 90px; align-self: flex-start; }
+.columna-centro { width: 610px; padding-bottom: 35px; }
+.columna-der { width: 290px; position: sticky; top: 87px; align-self: flex-start; }
+
+.fila-menu {
+    display: flex;
+    align-items: center;
+    gap: 14px; height: 49px;
+    padding: 6px 10px; border-radius: 8px;
+    font-weight: 600;
+}
+
+.fila-menu:hover { background-color: #26332a; }
+
+.icono {
+    width: 36px;
+    display: flex;
+    justify-content: center;
+}
+
+.icono .icono-png {
+    width: 30px; height: 30px;
+}
+
+.columna-izq > nav:first-child .fila-menu:nth-child(3n + 1) {
+    color: #35c46a;
+}
+
+.columna-izq > nav:first-child .fila-menu:nth-child(3n + 2) {
+    color: #f27cab;
+}
+
+.columna-izq > nav:first-child .fila-menu:nth-child(3n) {
+    color: #f5ca45;
+}
+
+.icono-gris {
+    width: 34px; height: 34px; border-radius: 50%;
+    background-color: #26332a;
+    font-size: 20px;
+    text-align: center; line-height: 30px;
+}
+
+.titulo-gris {
+    font-size: 15px; font-weight: 600;
+    color: #f27cab;
+    margin: 0 10px 9px 10px;
+}
+
+.mini-foto { width: 36px; height: 36px; border-radius: 7px; }
+
+.pie-pagina {
+    font-size: 11px; line-height: 1.8;
+    color: #a3afa6;
+    margin: 30px 10px;
+}
+
+.encabezado { margin-bottom: 22px; }
+
+.encabezado h1 { font-size: 25px; color: #35c46a; }
+
+.historias {
+    display: flex;
+    gap: 9px;
+    margin-bottom: 23px;
+    overflow-x: auto;
+}
+
+.historia {
+    flex: 0 0 138px;
+    display: block;
+    height: 195px; position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s;
+}
+
+.historia:hover { transform: translateY(-3px); }
+
+.historia::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(transparent 40%, rgba(0, 0, 0, 0.75));
+}
+
+.historia-avatar {
+    position: absolute;
+    top: 11px; left: 10px; z-index: 2;
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    border: 3px solid #35c46a;
+}
+
+.historia:nth-child(even) .historia-avatar { border-color: #f27cab; }
+
+.historia:nth-child(3) .historia-avatar { border-color: #f5ca45; }
+
+.historia-nombre {
+    position: absolute;
+    bottom: 12px; left: 10px; right: 8px;
+    z-index: 2;
+    color: white; font-size: 12px; font-weight: 600;
+}
+
+.filtro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 19px 2px 12px;
+    color: #a3afa6;
+}
+
+.filtro h2 { font-size: 13px; color: #f5ca45; }
+
+.filtro span { font-size: 11px; }
+
+.filtro .chevron { color: #f27cab; }
+
+.publicacion { margin-bottom: 20px; overflow: hidden; }
+
+.publicacion-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 15px 17px 0 17px;
+}
+
+.publicacion-cabecera h3 {
+    font-size: 14px; margin-bottom: 3px;
+    color: #f27cab;
+}
+
+.hora { font-size: 11px; color: #a3afa6; }
+
+.puntos {
+    margin-left: auto;
+    width: 36px; height: 36px; border-radius: 50%;
+    color: #a3afa6;
+    font-size: 20px; text-align: center; line-height: 32px;
+}
+
+.puntos:hover { background-color: #26332a; }
+
+.publicacion-texto {
+    white-space: pre-line;
+    font-size: 13px; line-height: 1.7;
+    padding: 12px 17px 14px 17px;
+}
+
+.publicacion-imagen { width: 100%; height: 360px; }
+
+.acciones-publicacion {
+    display: flex;
+    justify-content: space-around;
+    padding: 6px 12px;
+    border-top: 1px solid #343e37;
+    border-bottom: 1px solid #343e37;
+    margin: 0 12px;
+}
+
+.btn-accion {
+    background: none;
+    border: none;
+    color: #a3afa6;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 6px 12px;
+    border-radius: 6px;
+    flex: 1;
+    text-align: center;
+}
+
+.btn-accion:hover {
+    background-color: #26332a;
+    color: #35c46a;
+}
+
+.caja-escribir {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 17px;
+}
+
+.avatar-comentario {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.input-comentario {
+    flex: 1;
+    background-color: #26332a;
+    color: #e8f1eb;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.input-comentario::placeholder {
+    color: #a3afa6;
+}
+
+.boton-enviar {
+    background-color: #35c46a;
+    color: #101512;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 18px;
+    font-weight: 600;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.boton-enviar:hover {
+    background-color: #2da85a;
+}
+
+.titulo-seccion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 29px; margin-bottom: 9px;
+}
+
+.titulo-seccion h2 { font-size: 14px; color: #f5ca45; }
+
+.puntos-chicos {
+    display: inline-block;
+    width: 30px; height: 30px; border-radius: 50%;
+    color: #a3afa6;
+    text-align: center; line-height: 30px;
+}
+
+.puntos-chicos:hover { background-color: #26332a; }
+
+.grupo {
+    background-color: #1a211c;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    overflow: hidden; margin-top: 13px;
+}
+
+.grupo-portada { width: 100%; height: 112px; }
+
+.grupo-info { padding: 12px; }
+
+.grupo-info h3 { font-size: 13px; color: #35c46a; }
+
+.grupo-info p {
+    font-size: 10px; line-height: 1.5;
+    color: #a3afa6;
+    margin-top: 4px;
+}
+
+.boton-unirse {
+    display: block;
+    height: 33px; margin-top: 12px;
+    border-radius: 6px;
+    background-color: #1d3b29;
+    color: #81e29e; font-size: 12px;
+    font-weight: 600; text-align: center;
+    line-height: 33px;
+}
+
+.boton-unirse:hover { background-color: #285038; }
+
+.cumple {
+    display: flex;
+    align-items: center;
+    gap: 12px; padding: 8px;
+    border-radius: 8px;
+    background-color: #403719;
+}
+
+.icono-cumple {
+    width: 34px; height: 34px;
+    flex-shrink: 0;
+    color: #f5ca45;
+}
+
+.cumple p { font-size: 12px; line-height: 1.6; }
+
+.cumple strong { color: #f5ca45; }
+
+.contacto {
+    display: flex;
+    align-items: center;
+    gap: 11px; height: 48px;
+    padding: 6px 5px;
+    border-radius: 8px; font-size: 13px;
+    font-weight: 600;
+}
+
+.contacto:hover { background-color: #26332a; }
+
+.en-linea {
+    position: relative;
+    display: block;
+    width: 33px; height: 33px;
+}
+
+.en-linea i {
+    position: absolute;
+    bottom: 0; right: 0;
+    width: 10px; height: 10px;
+    border: 2px solid #101512;
+    border-radius: 50%;
+    background-color: #279b50;
+}
+
+.fondo-cafe {
+    background: #526b55
+        url("./download (22).png") center / cover;
+}
+
+.contenedor-menu-notificaciones {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.contenedor-menu-notificaciones > a {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panel-notificaciones {
+    position: absolute;
+    top: 60px;
+    right: -80px;
+    width: 340px;
+    background-color: #1a211c;
+    border: 1px solid #343e37;
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
+
+.oculto {
+    display: none;
+}
+
+.titulo-notificaciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #343e37;
+}
+
+.titulo-notificaciones h2 {
+    font-size: 14px;
+    color: #f5ca45;
+}
+
+.contador {
+    background-color: #f27cab;
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.item-noti {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.item-noti:hover {
+    background-color: #26332a;
+}
+
+.nueva {
+    background-color: #16221a;
+    border-left: 3px solid #35c46a;
+}
+
+.avatar-noti {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+.avatar-verde { background-color: #35c46a; color: #101512; }
+.avatar-rosado { background-color: #f27cab; color: #ffffff; }
+.avatar-amarillo { background-color: #f5ca45; color: #101512; }
+
+.info-noti p {
+    font-size: 13px;
+    color: #e8f1eb;
+    line-height: 1.3;
+}
+
+.info-noti span {
+    font-size: 11px;
+    color: #f5ca45;
+    display: block;
+    margin-top: 3px;
+}

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook | Inicio</title>
+    <link rel="stylesheet" href="./STYLEINICIO.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="topbar-izq">
+            <a href="./perfil.html" class="perfil-superior" aria-label="Ver perfil">
+                <img src="./me.png" alt="Mi perfil">
+            </a>
+            <div class="buscador">
+                <span class="icono-png icono-buscar icono-inline"></span>
+                <input type="search" aria-label="Buscar en Facebook" placeholder="Buscar en Facebook">
+            </div>
+        </div>
+
+        <nav class="menu-principal">
+            <a href="#" class="activo" aria-label="Inicio"><span class="icono-png icono-menu icono-inicio"></span></a>
+            <a href="#" aria-label="Amigos"><span class="icono-png icono-menu icono-amigos"></span></a>
+            <a href="#" aria-label="Video"><span class="icono-png icono-menu icono-video"></span></a>
+            <a href="#" aria-label="Marketplace"><span class="icono-png icono-menu icono-marketplace"></span></a>
+            <div class="contenedor-menu-notificaciones">
+                <a href="#" aria-label="Notificaciones" onclick="alternarNotificaciones()">
+                    <span class="icono-png icono-menu icono-notificaciones"></span>
+                </a>
+
+                <div id="panelNotificaciones" class="panel-notificaciones oculto">
+                    <div class="titulo-notificaciones">
+                        <h2>Notificaciones</h2>
+                        <span class="contador">3</span>
+                    </div>
+
+                    <div class="item-noti nueva">
+                        <div class="avatar-noti avatar-verde">CM</div>
+                        <div class="info-noti">
+                            <p>Carlos Méndez reaccionó a tu foto.</p>
+                            <span>Hace 5 min</span>
+                        </div>
+                    </div>
+
+                    <div class="item-noti nueva">
+                        <div class="avatar-noti avatar-rosado">LR</div>
+                        <div class="info-noti">
+                            <p>Laura Rojas comentó tu publicación.</p>
+                            <span>Hace 22 min</span>
+                        </div>
+                    </div>
+
+                    <div class="item-noti">
+                        <div class="avatar-noti avatar-amarillo">AG</div>
+                        <div class="info-noti">
+                            <p>Andrés Gómez te envió solicitud.</p>
+                            <span>Hace 1 hora</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <a href="./login-html.html" class="perfil-superior" aria-label="Ver perfil">
+            <img src="./facebook_black_logo_icon_147136.png" alt="">
+        </a>
+
+    </header>
+
+    <div class="pagina">
+
+       <div class="columna-izq">
+         <nav aria-label="Menú principal">
+        <a href="./publicacion.html" class="fila-menu"><span class="icono"><span class="icono-png icono-publicar"></span></span> Crear publicación</a>
+        <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-amigos"></span></span> Amigos</a>
+        <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-video"></span></span> Video</a>
+        <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-marketplace"></span></span> Marketplace</a>
+        <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-grupos"></span></span> Grupos</a>
+        <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-eventos"></span></span> Eventos</a>
+        <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-paginas"></span></span> Páginas</a>
+        <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-calendario"></span></span> Calendario</a>
+        <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-configuracion"></span></span> Configuración</a>
+        </nav>
+        <div class="separador"></div>
+            <nav aria-label="Tus accesos Directos">
+                <p class="titulo-gris">Tus accesos directos</p>
+                <a href="#" class="fila-menu">
+                    <div class="mini-foto foto-escritorio"></div>
+                    <span class="nombre">Desarrollo Web</span>
+                </a>
+                <a href="#" class="fila-menu">
+                    <div class="mini-foto foto-montanas"></div>
+                    <span>Viajeros por el mundo</span>
+                </a>
+            </nav>
+            <footer class="pie-pagina">
+                <a href="#">Privacidad</a> ·
+                <a href="#">Condiciones</a> ·
+                <a href="#">Publicidad</a> ·
+                <a href="#">Opciones de anuncios</a> ·
+                <a href="#">Cookies</a> ·
+                <a href="#">Más</a>
+            </footer>
+
+       </div>
+
+        <main class="columna-centro">
+
+            <div class="encabezado">
+                <h1>Inicio</h1>
+            </div>
+
+            <section class="historias">
+                <a href="#" class="historia fondo-montanas historia-luis">
+                    <div class="historia-avatar foto-luis"></div>
+                    <span class="historia-nombre">Vicent viccini</span>
+                </a>
+                <a href="#" class="historia fondo-atardecer">
+                    <div class="historia-avatar foto-maria"></div>
+                    <span class="historia-nombre">Panam Palmer</span>
+                </a>
+                <a href="#" class="historia fondo-urbano historia-carlos">
+                    <div class="historia-avatar foto-carlos"></div>
+                    <span class="historia-nombre">Jhonny Silverhand</span>
+                </a>
+                <a href="#" class="historia fondo-cafe historia-laura">
+                    <div class="historia-avatar foto-laura"></div>
+                    <span class="historia-nombre">Martha</span>
+                </a>
+            </section>
+
+            <div class="filtro">
+                <h2>Publicaciones recientes</h2>
+                <span>Más recientes <span class="chevron">⌄</span></span>
+            </div>
+
+            <article class="tarjeta publicacion">
+                <div class="publicacion-cabecera">
+                    <div class="avatar foto-luis"></div>
+                    <div>
+                        <h3>Vicent viccini</h3>
+                        <span class="hora">2 h · Público</span>
+                    </div>
+                    <a href="#" class="puntos">···</a>
+                </div>
+
+                <p class="publicacion-texto">Hoy logré un sueño: tener este vehículo.</p>
+
+                <div class="publicacion-imagen foto-publicacion-luis"></div>
+
+                <div class="acciones-publicacion">
+                    <button type="button" class="btn-accion">Me gusta</button>
+                    <button type="button" class="btn-accion">Comentar</button>
+                    <button type="button" class="btn-accion">Compartir</button>
+                </div>
+
+                <div class="caja-escribir">
+                    <img src="./me.png" alt="" class="avatar-comentario">
+                    <input type="text" class="input-comentario" placeholder="Escribe un comentario...">
+                    <button type="button" class="boton-enviar">Enviar</button>
+                </div>
+            </article>
+
+            <article class="tarjeta publicacion">
+                <div class="publicacion-cabecera">
+                    <div class="avatar foto-maria"></div>
+                    <div>
+                        <h3>Panam Palmer</h3>
+                        <span class="hora">2 h · Público</span>
+                    </div>
+                    <a href="#" class="puntos">···</a>
+                </div>
+
+                <p class="publicacion-texto">Un paseo por la ciudad.</p>
+
+                <div class="publicacion-imagen foto-publicacion-maria"></div>
+
+                <div class="acciones-publicacion">
+                    <button type="button" class="btn-accion">Me gusta</button>
+                    <button type="button" class="btn-accion">Comentar</button>
+                    <button type="button" class="btn-accion">Compartir</button>
+                </div>
+
+                <div class="caja-escribir">
+                    <img src="./me.png" alt="" class="avatar-comentario">
+                    <input type="text" class="input-comentario" placeholder="Escribe un comentario...">
+                    <button type="button" class="boton-enviar">Enviar</button>
+                </div>
+            </article>
+
+            <article class="tarjeta publicacion">
+                <div class="publicacion-cabecera">
+                    <div class="avatar foto-laura"></div>
+                    <div>
+                        <h3>Martha</h3>
+                        <span class="hora">3 h · Público</span>
+                    </div>
+                    <a href="#" class="puntos">···</a>
+                </div>
+
+                <p class="publicacion-texto">Hoy salí a ver el atardecer.</p>
+
+                <div class="publicacion-imagen foto-publicacion-laura"></div>
+
+                <div class="acciones-publicacion">
+                    <button type="button" class="btn-accion">Me gusta</button>
+                    <button type="button" class="btn-accion">Comentar</button>
+                    <button type="button" class="btn-accion">Compartir</button>
+                </div>
+
+                <div class="caja-escribir">
+                    <img src="./me.png" alt="" class="avatar-comentario">
+                    <input type="text" class="input-comentario" placeholder="Escribe un comentario...">
+                    <button type="button" class="boton-enviar">Enviar</button>
+                </div>
+            </article>
+        </main>
+
+        <aside class="columna-der">
+            <div class="titulo-seccion">
+                <h2>Grupos sugeridos</h2>
+                <a href="#" class="puntos-chicos">···</a>
+            </div>
+
+            <div class="grupo">
+                <div class="grupo-portada foto-escritorio"></div>
+                <div class="grupo-info">
+                    <h3>Desarrollo Web</h3>
+                    <p>1,2 mil miembros · 8 publicaciones al día</p>
+                    <a href="#" class="boton-unirse">+ Unirte al grupo</a>
+                </div>
+            </div>
+
+            <div class="linea"></div>
+
+            <div class="titulo-seccion">
+                <h2>Cumpleaños</h2>
+            </div>
+            <div class="cumple">
+                <span class="icono-png icono-regalo icono-cumple"></span>
+                <p>Hoy es el cumpleaños de <strong>Elena Vargas</strong>.</p>
+            </div>
+
+            <div class="linea"></div>
+
+            <div class="titulo-seccion">
+                <h2>Contactos</h2>
+                <div>
+                    <a href="#" class="puntos-chicos" aria-label="Buscar contactos"><span class="icono-png icono-buscar icono-busqueda"></span></a>
+                    <a href="#" class="puntos-chicos">···</a>
+                </div>
+            </div>
+
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-maria"></span><i></i></span> Panam Palmer</a>
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-carlos"></span><i></i></span> Jhonny Silverhand</a>
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-laura"></span><i></i></span> Martha</a>
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-jose"></span><i></i></span> José López</a>
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-elena"></span><i></i></span> Elena Vargas</a>
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-luis"></span><i></i></span> Vicent viccini</a>
+
+            <div class="linea"></div>
+
+            <div class="titulo-seccion">
+                <h2>Conversaciones en grupo</h2>
+            </div>
+            <a href="#" class="contacto">
+                Crear nuevo grupo
+            </a>
+        </aside>
+
+    </div>
+
+    <script src="./app.js"></script>
+
+</body>
+</html>

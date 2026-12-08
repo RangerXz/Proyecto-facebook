@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear publicación</title>
+    <link rel="stylesheet" href="./publicacion.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <div class="topbar-izq">
+            <a href="./perfil.html" class="perfil-superior" aria-label="Mi perfil">
+                <img src="./me.png" alt="Mi perfil">
+            </a>
+
+            <div class="buscador">
+                <span class="icono-png icono-buscar"></span>
+                <input type="search" placeholder="Buscar en Facebook" aria-label="Buscar en Facebook">
+            </div>
+        </div>
+
+        <nav class="menu-principal">
+            <a href="./INICIO.html" aria-label="Inicio">
+                <span class="icono-png icono-menu icono-inicio"></span>
+            </a>
+            <a href="#" aria-label="Amigos">
+                <span class="icono-png icono-menu icono-amigos"></span>
+            </a>
+            <a href="#" aria-label="Video">
+                <span class="icono-png icono-menu icono-video"></span>
+            </a>
+            <a href="#" aria-label="Marketplace">
+                <span class="icono-png icono-menu icono-marketplace"></span>
+            </a>
+            <a href="#" aria-label="Notificaciones">
+                <span class="icono-png icono-menu icono-notificaciones"></span>
+            </a>
+        </nav>
+
+        <a href="./INICIO.html" class="volver-inicio">← Volver al inicio</a>
+    </header>
+
+    <main class="contenedor-editor">
+        <section class="tarjeta-editor">
+            <div class="cabecera-editor">
+                <h1>Crear publicación</h1>
+                <a href="./INICIO.html" class="cerrar-editor" aria-label="Cerrar">✕</a>
+            </div>
+
+            <div class="autor-editor">
+                <img src="./me.png" alt="Foto del autor" class="avatar-autor">
+                <div class="datos-autor">
+                    <h2>Carlos A</h2>
+                    <span class="etiqueta-privacidad">🌎 Público ⌄</span>
+                </div>
+            </div>
+
+            <div class="cuerpo-editor">
+                <textarea class="area-texto" rows="5" placeholder="¿Qué estás pensando, Carlos?"></textarea>
+
+                <div class="vista-previa-fondo">
+                    <span class="etiqueta-estilo">Estilo de tarjeta</span>
+                    <p class="texto-muestra">HTML · CSS · JAVASCRIPT</p>
+                    <span class="subtexto-muestra">CREANDO EL FUTURO WEB</span>
+                </div>
+            </div>
+
+            <div class="caja-adjuntos">
+                <span class="titulo-adjuntos">Agregar a tu publicación</span>
+                <div class="botones-adjuntos">
+                    <button type="button" class="btn-adjunto adjunto-verde">📷 Foto / video</button>
+                    <button type="button" class="btn-adjunto adjunto-rosa">😊 Sentimiento</button>
+                    <button type="button" class="btn-adjunto adjunto-amarillo">📍 Ubicación</button>
+                </div>
+            </div>
+
+            <div class="pie-editor">
+                <a href="./INICIO.html" class="btn-cancelar">Cancelar</a>
+                <button type="button" class="btn-publicar">Publicar</button>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
