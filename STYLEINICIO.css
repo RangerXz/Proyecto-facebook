@@ -33,11 +33,8 @@ input { font-family: inherit; border: none; outline: none; }
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
 }
 
-/* IMÁGENES DE PERFIL, HISTORIAS Y PUBLICACIONES
-   Todas usan "center / cover". El color antes de url() es un RESPALDO
-   que se ve mientras la imagen carga o si falla. */
+/* IMÁGENES DE PERFIL, HISTORIAS Y PUBLICACIONES */
 
-/* Fotos de perfil (se usan con .avatar, .mini-foto, .historia-avatar...). */
 .foto-maria { background: #397c55 url("./download (24).png") center / cover; }
 
 .foto-carlos {
@@ -55,12 +52,16 @@ input { font-family: inherit; border: none; outline: none; }
 .foto-elena { background: #517247 url("./download (23) (1).png") center / cover; }
 .foto-luis { background: #386e4d url("./download (23).png") center / cover; }
 
-/* Imágenes de apoyo del perfil (escritorio y montañas). */
-.foto-escritorio { background: #35493a url("./icognito.png") center / cover; }
-.foto-montanas { background: #345443 url("./back-in-time.png") center / cover; }
+.foto-escritorio {
+    background: #35493a
+        url("./icognito.png") center / cover;
+}
+.foto-montanas {
+    background: #345443
+        url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+        center / cover;
+}
 
-/* Imágenes grandes de las publicaciones del muro. */
-/* position "center 15%" encuadra la parte alta de la foto (el auto/persona). */
 .foto-publicacion-luis {
     background: url("./Coolly Leaning Beside a Porsche.png") center / cover;
     background-position: center 15%;
@@ -76,21 +77,33 @@ input { font-family: inherit; border: none; outline: none; }
         center / cover;
 }
 
-/* Portadas de los grupos sugeridos (columna derecha). */
-.fondo-montanas { background: #345443 url("./back-in-time.png") center / cover; }
-
-.fondo-atardecer {
-    background: url("./Panam Palmer & V from Cyberpunk to GTAVI.png")
+.fondo-montanas {
+    background: #345443
+        url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
         center / cover;
 }
 
-.fondo-lago { background: #31583e url("./rockstar.png") center / cover; }
+.fondo-atardecer {
+    background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+        center / cover;
+}
 
-/* Fondos de las tarjetas de historias. Solo cambian la imagen: el tamaño y
-   la posición base los define la clase .historia. */
+.fondo-urbano {
+    background: #31583e
+        url("./Panam Palmer & V from Cyberpunk to GTAVI.png") center / cover;
+}
+
 .historia-laura {
     background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
         center / cover;
+}
+
+.fondo-jose {
+    background: #718047 url("./Perfect Face - Jordan Barrett.png") center / cover;
+}
+
+.fondo-elena {
+    background: #517247 url("./download (23) (1).png") center / cover;
 }
 
 .historia-luis {
@@ -98,25 +111,21 @@ input { font-family: inherit; border: none; outline: none; }
     background-position: center 15%;
 }
 
-.historia-carlos { background-image: url("./rockstar.png"); }
+.historia-carlos {
+    background-image: url("./rockstar.png");
+}
 
-/* AVATARES
-   Se combinan con una clase .foto-* para poner la imagen. */
+/* AVATARES */
 
-/* Círculo de 40px. flex-shrink: 0 evita que se aplaste dentro de un flex. */
 .avatar {
     width: 40px; height: 40px; border-radius: 50%;
     flex-shrink: 0; display: block;
 }
 
-/* Modificador: versión pequeña para la lista de contactos. */
 .avatar-contacto { width: 33px; height: 33px; }
 
-/* BARRA SUPERIOR (.topbar)
-   Logo, buscador, navegación central y botones. */
+/* BARRA SUPERIOR (.topbar) */
 
-/* Barra fija arriba al hacer scroll (sticky). z-index alto para quedar
-   por encima del contenido. */
 .topbar {
     height: 64px;
     background-color: #1a211c;
@@ -128,12 +137,11 @@ input { font-family: inherit; border: none; outline: none; }
     top: 0;
     z-index: 30;
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+    animation: barra-aparecer 400ms ease-out both;
 }
 
-/* Grupo izquierdo: logo + buscador. */
 .topbar-izq { display: flex; align-items: center; gap: 10px; }
 
-/* Logo: círculo verde; overflow oculta lo que sobresalga de la imagen. */
 .logo {
     width: 42px;
     height: 42px;
@@ -145,13 +153,11 @@ input { font-family: inherit; border: none; outline: none; }
     overflow: hidden;
 }
 
-/* La imagen del logo se convierte en blanco (brightness 0 + invert 1). */
 .logo img {
     width: 42px; height: 42px;
     object-fit: cover; filter: brightness(0) invert(1);
 }
 
-/* Buscador en forma de píldora. */
 .buscador {
     display: flex;
     align-items: center;
@@ -160,10 +166,8 @@ input { font-family: inherit; border: none; outline: none; }
     background-color: #26332a;
 }
 
-/* El input se funde con el fondo del buscador. */
 .buscador input { width: 186px; background: none; font-size: 13px; }
 
-/* Los colores de los iconos y variables de ellos. */
 .icono-png {
     display: block;
     background-color: currentColor;
@@ -193,8 +197,6 @@ input { font-family: inherit; border: none; outline: none; }
     width: 16px; height: 16px;
 }
 
-/* Navegación central: centrada de forma ABSOLUTA respecto a la topbar
-   (left 50% + translateX -50%), sin depender de los lados. */
 .menu-principal {
     display: flex; gap: 8px;
     width: 570px; height: 100%;
@@ -203,7 +205,6 @@ input { font-family: inherit; border: none; outline: none; }
     transform: translateX(-50%);
 }
 
-/* Cada botón ocupa el mismo ancho (flex: 1). */
 .menu-principal a {
     flex: 1;
     display: flex;
@@ -215,34 +216,30 @@ input { font-family: inherit; border: none; outline: none; }
 
 .menu-principal a:hover { background-color: #26332a; }
 
-/* Pestaña activa: subrayado verde de 3px. */
 .menu-principal a.activo { border-bottom: 3px solid #35c46a; }
 
 .icono-menu { width: 26px; height: 26px; }
 
-/* Perfil en la parte superior derecha. */
 .perfil-superior {
-    width: 42px;
-    height: 42px;
+    display: block;
+    width: 40px;
+    height: 40px;
     border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: #26332a;
     overflow: hidden;
+    cursor: pointer;
 }
 
 .perfil-superior img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    border-radius: 50%;
 }
 
 .perfil-superior:hover { background-color: #35463a; }
 
-/* LAYOUT DE TRES COLUMNAS (pantallas grandes) */
+/* LAYOUT DE TRES COLUMNAS */
 
-/* Contenedor general: flex centrado con ancho máximo. */
 .pagina {
     display: flex;
     justify-content: center;
@@ -251,28 +248,29 @@ input { font-family: inherit; border: none; outline: none; }
     max-width: 100%;
     margin: 0 auto;
     padding: 27px 24px 0 16px;
+    animation: contenido-aparecer 500ms 80ms ease-out both;
 }
 
-/* Las columnas laterales son sticky: se quedan fijas al hacer scroll.
-   align-self: flex-start es OBLIGATORIO para que sticky funcione en flex. */
 .columna-izq { width: 260px; position: sticky; top: 90px; align-self: flex-start; }
 .columna-centro { width: 610px; padding-bottom: 35px; }
 .columna-der { width: 290px; position: sticky; top: 87px; align-self: flex-start; }
 
-/* COLUMNA IZQUIERDA: enlaces y accesos directos */
+/* COLUMNA IZQUIERDA */
 
-/* Fila del menú: icono + texto, con hover gris. */
 .fila-menu {
     display: flex;
     align-items: center;
     gap: 14px; height: 49px;
     padding: 6px 10px; border-radius: 8px;
     font-weight: 600;
+    transition: background-color 180ms ease, transform 180ms ease;
 }
 
-.fila-menu:hover { background-color: #26332a; }
+.fila-menu:hover {
+    background-color: #26332a;
+    transform: translateX(3px);
+}
 
-/* Caja del icono. */
 .icono {
     width: 36px;
     display: flex;
@@ -283,7 +281,6 @@ input { font-family: inherit; border: none; outline: none; }
     width: 30px; height: 30px;
 }
 
-/* Ciclo de colores del texto cada 3 filas: verde -> rosa -> amarillo. */
 .columna-izq > nav:first-child .fila-menu:nth-child(3n + 1) {
     color: #35c46a;
 }
@@ -296,7 +293,6 @@ input { font-family: inherit; border: none; outline: none; }
     color: #f5ca45;
 }
 
-/* Círculo gris para iconos tipo emoji. */
 .icono-gris {
     width: 34px; height: 34px; border-radius: 50%;
     background-color: #26332a;
@@ -304,42 +300,35 @@ input { font-family: inherit; border: none; outline: none; }
     text-align: center; line-height: 30px;
 }
 
-/* Título de sección en rosa. */
 .titulo-gris {
     font-size: 15px; font-weight: 600;
     color: #f27cab;
     margin: 0 10px 9px 10px;
 }
 
-/* Miniatura cuadrada con esquinas redondeadas (accesos directos). */
 .mini-foto { width: 36px; height: 36px; border-radius: 7px; }
 
-/* Texto legal del pie de la columna. */
 .pie-pagina {
     font-size: 11px; line-height: 1.8;
     color: #a3afa6;
     margin: 30px 10px;
 }
 
-/* COLUMNA CENTRAL: historias, editor y muro */
+/* COLUMNA CENTRAL */
 
-/* Encabezado de la página con título verde. */
 .encabezado { margin-bottom: 22px; }
 
 .encabezado h1 { font-size: 25px; color: #35c46a; }
 
-/* Historias */
-
-/* Fila de tarjetas de historias; cada una reparte el ancho (flex: 1). */
 .historias {
     display: flex;
-    gap: 9px; margin-bottom: 23px;
+    gap: 9px;
+    margin-bottom: 23px;
+    overflow-x: auto;
 }
 
-/* Tarjeta de historia: position relative para colocar avatar, nombre
-   y degradado encima. Sube 3px al pasar el cursor. */
 .historia {
-    flex: 1;
+    flex: 0 0 138px;
     display: block;
     height: 195px; position: relative;
     overflow: hidden;
@@ -350,7 +339,6 @@ input { font-family: inherit; border: none; outline: none; }
 
 .historia:hover { transform: translateY(-3px); }
 
-/* Degradado oscuro inferior para que el nombre sea legible. */
 .historia::after {
     content: "";
     position: absolute;
@@ -361,7 +349,6 @@ input { font-family: inherit; border: none; outline: none; }
     background: linear-gradient(transparent 40%, rgba(0, 0, 0, 0.75));
 }
 
-/* Avatar arriba a la izquierda con anillo de color (verde por defecto). */
 .historia-avatar {
     position: absolute;
     top: 11px; left: 10px; z-index: 2;
@@ -370,20 +357,16 @@ input { font-family: inherit; border: none; outline: none; }
     border: 3px solid #35c46a;
 }
 
-/* Anillos alternados: pares rosa, tercera amarilla. */
 .historia:nth-child(even) .historia-avatar { border-color: #f27cab; }
 
 .historia:nth-child(3) .historia-avatar { border-color: #f5ca45; }
 
-/* Nombre abajo a la izquierda, por encima del degradado (z-index 2). */
 .historia-nombre {
     position: absolute;
     bottom: 12px; left: 10px; right: 8px;
     z-index: 2;
     color: white; font-size: 12px; font-weight: 600;
 }
-
-/* Filtro de orden del muro */
 
 .filtro {
     display: flex;
@@ -401,10 +384,8 @@ input { font-family: inherit; border: none; outline: none; }
 
 /* Publicaciones */
 
-/* overflow hidden recorta la imagen a las esquinas redondeadas. */
 .publicacion { margin-bottom: 20px; overflow: hidden; }
 
-/* Cabecera: avatar + nombre/hora + botón de puntos. */
 .publicacion-cabecera {
     display: flex;
     align-items: center;
@@ -412,7 +393,6 @@ input { font-family: inherit; border: none; outline: none; }
     padding: 15px 17px 0 17px;
 }
 
-/* Nombre del autor en rosa. */
 .publicacion-cabecera h3 {
     font-size: 14px; margin-bottom: 3px;
     color: #f27cab;
@@ -420,7 +400,6 @@ input { font-family: inherit; border: none; outline: none; }
 
 .hora { font-size: 11px; color: #a3afa6; }
 
-/* Botón "..." empujado a la derecha con margin-left: auto. */
 .puntos {
     margin-left: auto;
     width: 36px; height: 36px; border-radius: 50%;
@@ -430,19 +409,124 @@ input { font-family: inherit; border: none; outline: none; }
 
 .puntos:hover { background-color: #26332a; }
 
-/* pre-line respeta los saltos de línea del HTML y colapsa espacios. */
 .publicacion-texto {
     white-space: pre-line;
     font-size: 13px; line-height: 1.7;
     padding: 12px 17px 14px 17px;
 }
 
-/* Imagen de la publicación (se combina con .foto-publicacion-*). */
 .publicacion-imagen { width: 100%; height: 360px; }
 
-/* COLUMNA DERECHA: grupos sugeridos, cumpleaños y contactos */
+/* Barra de acciones (Me gusta, Comentar, Compartir) */
+.acciones-publicacion {
+    display: flex;
+    justify-content: space-around;
+    padding: 6px 12px;
+    border-top: 1px solid #343e37;
+    border-bottom: 1px solid #343e37;
+    margin: 0 12px;
+}
 
-/* Título de cada bloque con botón "..." a la derecha. */
+.btn-accion {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: none;
+    border: none;
+    color: #a3afa6;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 6px 12px;
+    border-radius: 6px;
+    flex: 1;
+    text-align: center;
+    transition: background-color 180ms ease, color 180ms ease;
+}
+
+.btn-accion img {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+    filter: invert(1);
+}
+
+.btn-accion:hover {
+    background-color: #26332a;
+    color: #35c46a;
+}
+
+@keyframes barra-aparecer {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes contenido-aparecer {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .topbar,
+    .pagina {
+        animation: none;
+    }
+
+    .fila-menu,
+    .btn-accion,
+    .historia {
+        transition: none;
+    }
+}
+
+/* Caja visual para escribir un comentario */
+
+.caja-escribir {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 17px;
+}
+
+.avatar-comentario {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.input-comentario {
+    flex: 1;
+    background-color: #26332a;
+    color: #e8f1eb;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.input-comentario::placeholder {
+    color: #a3afa6;
+}
+
+.boton-enviar {
+    background-color: #35c46a;
+    color: #101512;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 18px;
+    font-weight: 600;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.boton-enviar:hover {
+    background-color: #2da85a;
+}
+
+/* COLUMNA DERECHA */
+
 .titulo-seccion {
     display: flex;
     justify-content: space-between;
@@ -452,7 +536,6 @@ input { font-family: inherit; border: none; outline: none; }
 
 .titulo-seccion h2 { font-size: 14px; color: #f5ca45; }
 
-/* Botón circular "..." pequeño. */
 .puntos-chicos {
     display: inline-block;
     width: 30px; height: 30px; border-radius: 50%;
@@ -462,8 +545,6 @@ input { font-family: inherit; border: none; outline: none; }
 
 .puntos-chicos:hover { background-color: #26332a; }
 
-/* Grupos sugeridos */
-
 .grupo {
     background-color: #1a211c;
     border-radius: 8px;
@@ -471,7 +552,6 @@ input { font-family: inherit; border: none; outline: none; }
     overflow: hidden; margin-top: 13px;
 }
 
-/* Portada (se combina con .fondo-*). */
 .grupo-portada { width: 100%; height: 112px; }
 
 .grupo-info { padding: 12px; }
@@ -484,7 +564,6 @@ input { font-family: inherit; border: none; outline: none; }
     margin-top: 4px;
 }
 
-/* Botón "Unirse": verde oscuro con texto verde claro. */
 .boton-unirse {
     display: block;
     height: 33px; margin-top: 12px;
@@ -497,9 +576,6 @@ input { font-family: inherit; border: none; outline: none; }
 
 .boton-unirse:hover { background-color: #285038; }
 
-/* Cumpleaños */
-
-/* Caja con fondo amarillento oscuro. */
 .cumple {
     display: flex;
     align-items: center;
@@ -508,7 +584,6 @@ input { font-family: inherit; border: none; outline: none; }
     background-color: #403719;
 }
 
-/* Icono de regalo. */
 .icono-cumple {
     width: 34px; height: 34px;
     flex-shrink: 0;
@@ -518,8 +593,6 @@ input { font-family: inherit; border: none; outline: none; }
 .cumple p { font-size: 12px; line-height: 1.6; }
 
 .cumple strong { color: #f5ca45; }
-
-/* Contactos */
 
 .contacto {
     display: flex;
@@ -532,15 +605,12 @@ input { font-family: inherit; border: none; outline: none; }
 
 .contacto:hover { background-color: #26332a; }
 
-/* Contenedor del avatar para posicionar el punto de estado encima. */
 .en-linea {
     position: relative;
     display: block;
     width: 33px; height: 33px;
 }
 
-/* Punto verde abajo a la derecha; el borde del color del fondo
-   lo separa visualmente del avatar. */
 .en-linea i {
     position: absolute;
     bottom: 0; right: 0;
@@ -550,10 +620,225 @@ input { font-family: inherit; border: none; outline: none; }
     background-color: #279b50;
 }
 
-/* OTROS */
-
-/* Fondo con imagen y color de respaldo. */
 .fondo-cafe {
     background: #526b55
         url("./download (22).png") center / cover;
+}
+
+/* Panel de notificaciones */
+.contenedor-menu-notificaciones {
+    flex: 1;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+.contenedor-menu-notificaciones > a {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.panel-notificaciones {
+    position: absolute;
+    top: 60px;
+    right: -80px;
+    width: 340px;
+    background-color: #1a211c;
+    border: 1px solid #343e37;
+    border-radius: 8px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
+
+.oculto {
+    display: none;
+}
+
+.titulo-notificaciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #343e37;
+}
+
+.titulo-notificaciones h2 {
+    font-size: 14px;
+    color: #f5ca45;
+}
+
+.contador {
+    background-color: #f27cab;
+    color: #ffffff;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.item-noti {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.item-noti:hover {
+    background-color: #26332a;
+}
+
+.nueva {
+    background-color: #16221a;
+    border-left: 3px solid #35c46a;
+}
+
+.avatar-noti {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+.avatar-verde { background-color: #35c46a; color: #101512; }
+.avatar-rosado { background-color: #f27cab; color: #ffffff; }
+.avatar-amarillo { background-color: #f5ca45; color: #101512; }
+
+.info-noti p {
+    font-size: 13px;
+    color: #e8f1eb;
+    line-height: 1.3;
+}
+
+.info-noti span {
+    font-size: 11px;
+    color: #f5ca45;
+    display: block;
+    margin-top: 3px;
+}
+
+@media (max-width: 1255px) {
+    .pagina {
+        width: 100%;
+        gap: 24px;
+        padding: 24px;
+    }
+
+    .columna-izq {
+        width: 220px;
+        flex: 0 0 220px;
+    }
+
+    .columna-centro {
+        width: auto;
+        min-width: 0;
+        flex: 1;
+    }
+
+    .columna-der {
+        width: 250px;
+        flex: 0 0 250px;
+    }
+}
+
+@media (max-width: 1050px) {
+    .pagina {
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .columna-izq {
+        width: 210px;
+        flex-basis: 210px;
+    }
+
+    .columna-der {
+        display: none;
+    }
+
+    .menu-principal {
+        width: min(48vw, 500px);
+    }
+}
+
+@media (max-width: 760px) {
+    .topbar {
+        padding: 0 12px;
+    }
+
+    .menu-principal {
+        position: static;
+        width: auto;
+        max-width: 500px;
+        flex: 1;
+        gap: 0;
+        margin: 0 8px;
+        transform: none;
+    }
+
+    .pagina {
+        gap: 0;
+        padding: 16px 12px 0;
+    }
+
+    .columna-izq {
+        display: none;
+    }
+
+    .columna-centro {
+        width: 100%;
+    }
+
+    .publicacion-imagen {
+        height: clamp(220px, 70vw, 360px);
+    }
+}
+
+@media (max-width: 520px) {
+    .topbar {
+        padding: 0 8px;
+    }
+
+    .buscador {
+        width: 40px;
+        justify-content: center;
+        padding: 0;
+    }
+
+    .buscador input {
+        display: none;
+    }
+
+    .menu-principal {
+        margin: 0 4px;
+    }
+
+    .menu-principal a {
+        min-width: 28px;
+    }
+
+    .caja-escribir {
+        gap: 6px;
+        padding: 12px;
+    }
+
+    .boton-enviar {
+        padding: 8px 10px;
+    }
 }

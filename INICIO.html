@@ -10,25 +10,60 @@
 
     <header class="topbar">
         <div class="topbar-izq">
-            <a href="#" class="logo" aria-label="Facebook">
-                <img src="./facebook_black_logo_icon_147136.png" alt="">
-            </a>
+             <a href="./perfil.html" class="perfil-superior">
+    <img src="./me.png" alt="Mi perfil">
+</a>
             <div class="buscador">
                 <span class="icono-png icono-buscar icono-inline" aria-hidden="true"></span>
-                <input type="search" aria-label="Buscar en Facebook" placeholder="Buscar en Facebook">
+                <input type="search" placeholder="Buscar en Facebook">
             </div>
         </div>
 
         <nav class="menu-principal">
-            <a href="#" class="activo" aria-label="Inicio"><span class="icono-png icono-menu icono-inicio" aria-hidden="true"></span></a>
-            <a href="#" aria-label="Amigos"><span class="icono-png icono-menu icono-amigos" aria-hidden="true"></span></a>
-            <a href="#" aria-label="Video"><span class="icono-png icono-menu icono-video" aria-hidden="true"></span></a>
-            <a href="#" aria-label="Marketplace"><span class="icono-png icono-menu icono-marketplace" aria-hidden="true"></span></a>
-            <a href="#" aria-label="Notificaciones"><span class="icono-png icono-menu icono-notificaciones" aria-hidden="true"></span></a>
+            <a href="#" class="activo"><span class="icono-png icono-menu icono-inicio" aria-hidden="true"></span></a>
+            <a href="#"><span class="icono-png icono-menu icono-amigos" aria-hidden="true"></span></a>
+            <a href="#"><span class="icono-png icono-menu icono-video" aria-hidden="true"></span></a>
+            <a href="#"><span class="icono-png icono-menu icono-marketplace" aria-hidden="true"></span></a>
+            <div class="contenedor-menu-notificaciones">
+                <a href="#" onclick="alternarNotificaciones()">
+                    <span class="icono-png icono-menu icono-notificaciones" aria-hidden="true"></span>
+                </a>
+
+                <div id="panelNotificaciones" class="panel-notificaciones oculto">
+                    <div class="titulo-notificaciones">
+                        <h2>Notificaciones</h2>
+                        <span class="contador">3</span>
+                    </div>
+
+                    <div class="item-noti nueva">
+                        <div class="avatar-noti avatar-verde">CM</div>
+                        <div class="info-noti">
+                            <p>Carlos Méndez reaccionó a tu foto.</p>
+                            <span>Hace 5 min</span>
+                        </div>
+                    </div>
+
+                    <div class="item-noti nueva">
+                        <div class="avatar-noti avatar-rosado">LR</div>
+                        <div class="info-noti">
+                            <p>Laura Rojas comentó tu publicación.</p>
+                            <span>Hace 22 min</span>
+                        </div>
+                    </div>
+
+                    <div class="item-noti">
+                        <div class="avatar-noti avatar-amarillo">AG</div>
+                        <div class="info-noti">
+                            <p>Andrés Gómez te envió solicitud.</p>
+                            <span>Hace 1 hora</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </nav>
 
-        <a href="#" class="perfil-superior" aria-label="Ver perfil">
-            <img src="./me.png" alt="">
+        <a href="./login-html.html" class="perfil-superior">
+            <img src="./facebook_black_logo_icon_147136.png" alt="">
         </a>
 
     </header>
@@ -36,7 +71,7 @@
     <div class="pagina">
 
        <div class="columna-izq">
-         <nav aria-label="Menú principal">
+         <nav>
         <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-publicar" aria-hidden="true"></span></span> Crear publicación</a>
         <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-amigos" aria-hidden="true"></span></span> Amigos</a>
         <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-video" aria-hidden="true"></span></span> Video</a>
@@ -48,7 +83,7 @@
         <a href="#" class="fila-menu"><span class="icono"><span class="icono-png icono-configuracion" aria-hidden="true"></span></span> Configuración</a>
         </nav>
         <div class="separador"></div>
-            <nav aria-label="Tus accesos Directos">
+            <nav>
                 <p class="titulo-gris">Tus accesos directos</p>
                 <a href="#" class="fila-menu">
                     <div class="mini-foto foto-escritorio"></div>
@@ -68,7 +103,6 @@
                 <a href="#">Más</a>
             </footer>
 
-
        </div>
 
         <main class="columna-centro">
@@ -80,19 +114,19 @@
             <section class="historias">
                 <a href="#" class="historia fondo-montanas historia-luis">
                     <div class="historia-avatar foto-luis"></div>
-                    <span class="historia-nombre">Luis Mora</span>
+                    <span class="historia-nombre">Vicent viccini</span>
                 </a>
                 <a href="#" class="historia fondo-atardecer">
                     <div class="historia-avatar foto-maria"></div>
-                    <span class="historia-nombre">María Torres</span>
+                    <span class="historia-nombre">Panam Palmer</span>
                 </a>
-                <a href="#" class="historia fondo-lago historia-carlos">
+                <a href="#" class="historia fondo-urbano historia-carlos">
                     <div class="historia-avatar foto-carlos"></div>
-                    <span class="historia-nombre">Carlos Reyes</span>
+                    <span class="historia-nombre">Jhonny Silverhand</span>
                 </a>
                 <a href="#" class="historia fondo-cafe historia-laura">
                     <div class="historia-avatar foto-laura"></div>
-                    <span class="historia-nombre">Laura Díaz</span>
+                    <span class="historia-nombre">Martha</span>
                 </a>
             </section>
 
@@ -101,11 +135,12 @@
                 <span>Más recientes <span class="chevron">⌄</span></span>
             </div>
 
+            <!-- Publicación 1 -->
             <article class="tarjeta publicacion">
                 <div class="publicacion-cabecera">
                     <div class="avatar foto-luis"></div>
                     <div>
-                        <h3>Luis Mora</h3>
+                        <h3>Vicent viccini</h3>
                         <span class="hora">2 h · Público</span>
                     </div>
                     <a href="#" class="puntos">···</a>
@@ -115,13 +150,27 @@
 
                 <div class="publicacion-imagen foto-publicacion-luis"></div>
 
+                <!-- Barra de acciones (Me gusta, Comentar, Compartir) -->
+                <div class="acciones-publicacion">
+                    <button type="button" class="btn-accion"><img src="./heart.png" alt=""> Me gusta</button>
+                    <button type="button" class="btn-accion"><img src="./chatting.png" alt=""> Comentar</button>
+                    <button type="button" class="btn-accion"><img src="./send.png" alt=""> Compartir</button>
+                </div>
+
+                <!-- Caja para escribir comentario -->
+                <div class="caja-escribir">
+                    <img src="./me.png" alt="" class="avatar-comentario">
+                    <input type="text" class="input-comentario" placeholder="Escribe un comentario...">
+                    <button type="button" class="boton-enviar">Enviar</button>
+                </div>
             </article>
 
+            <!-- Publicación 2 -->
             <article class="tarjeta publicacion">
                 <div class="publicacion-cabecera">
                     <div class="avatar foto-maria"></div>
                     <div>
-                        <h3>María Torres</h3>
+                        <h3>Panam Palmer</h3>
                         <span class="hora">2 h · Público</span>
                     </div>
                     <a href="#" class="puntos">···</a>
@@ -131,13 +180,25 @@
 
                 <div class="publicacion-imagen foto-publicacion-maria"></div>
 
+                <div class="acciones-publicacion">
+                    <button type="button" class="btn-accion"><img src="./heart.png" alt=""> Me gusta</button>
+                    <button type="button" class="btn-accion"><img src="./chatting.png" alt=""> Comentar</button>
+                    <button type="button" class="btn-accion"><img src="./send.png" alt=""> Compartir</button>
+                </div>
+
+                <div class="caja-escribir">
+                    <img src="./me.png" alt="" class="avatar-comentario">
+                    <input type="text" class="input-comentario" placeholder="Escribe un comentario...">
+                    <button type="button" class="boton-enviar">Enviar</button>
+                </div>
             </article>
 
+            <!-- Publicación 3 -->
             <article class="tarjeta publicacion">
                 <div class="publicacion-cabecera">
                     <div class="avatar foto-laura"></div>
                     <div>
-                        <h3>Laura Díaz</h3>
+                        <h3>Martha</h3>
                         <span class="hora">3 h · Público</span>
                     </div>
                     <a href="#" class="puntos">···</a>
@@ -147,6 +208,17 @@
 
                 <div class="publicacion-imagen foto-publicacion-laura"></div>
 
+                <div class="acciones-publicacion">
+                    <button type="button" class="btn-accion"><img src="./heart.png" alt=""> Me gusta</button>
+                    <button type="button" class="btn-accion"><img src="./chatting.png" alt=""> Comentar</button>
+                    <button type="button" class="btn-accion"><img src="./send.png" alt=""> Compartir</button>
+                </div>
+
+                <div class="caja-escribir">
+                    <img src="./me.png" alt="" class="avatar-comentario">
+                    <input type="text" class="input-comentario" placeholder="Escribe un comentario...">
+                    <button type="button" class="boton-enviar">Enviar</button>
+                </div>
             </article>
         </main>
 
@@ -180,17 +252,17 @@
             <div class="titulo-seccion">
                 <h2>Contactos</h2>
                 <div>
-                    <a href="#" class="puntos-chicos" aria-label="Buscar contactos"><span class="icono-png icono-buscar icono-busqueda" aria-hidden="true"></span></a>
+                    <a href="#" class="puntos-chicos"><span class="icono-png icono-buscar icono-busqueda" aria-hidden="true"></span></a>
                     <a href="#" class="puntos-chicos">···</a>
                 </div>
             </div>
 
-            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-maria"></span><i></i></span> María Torres</a>
-            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-carlos"></span><i></i></span> Carlos Reyes</a>
-            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-laura"></span><i></i></span> Laura Díaz</a>
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-maria"></span><i></i></span> Panam Palmer</a>
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-carlos"></span><i></i></span> Jhonny Silverhand</a>
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-laura"></span><i></i></span> Martha</a>
             <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-jose"></span><i></i></span> José López</a>
             <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-elena"></span><i></i></span> Elena Vargas</a>
-            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-luis"></span><i></i></span> Luis Mora</a>
+            <a href="#" class="contacto"><span class="en-linea"><span class="avatar avatar-contacto foto-luis"></span><i></i></span> Vicent viccini</a>
 
             <div class="linea"></div>
 
@@ -203,6 +275,8 @@
         </aside>
 
     </div>
+
+    <script src="./app.js"></script>
 
 </body>
 </html>
