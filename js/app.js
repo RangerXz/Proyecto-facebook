@@ -4,7 +4,7 @@ function validar() {
     const p = document.getElementById("contrasena").value;
 
     if (u === "admin" && p === "12345") {
-        window.location.href = "INICIO.html";
+        window.location.href = "../index.html";
     } else {
         alert("incorrecto");
     }

@@ -35,84 +35,84 @@ input { font-family: inherit; border: none; outline: none; }
 
 /* IMÁGENES DE PERFIL, HISTORIAS Y PUBLICACIONES */
 
-.foto-maria { background: #397c55 url("./download (24).png") center / cover; }
+.foto-maria { background: #397c55 url("../asuntos/fotos/download (24).png") center / cover; }
 
 .foto-carlos {
-    background: #356b48 url("./Johnny Sliver Hand - Cyberpunk 2077.png")
+    background: #356b48 url("../asuntos/fotos/Johnny Sliver Hand - Cyberpunk 2077.png")
         center / cover;
 }
 
-.foto-laura { background: #526b55 url("./download (22).png") center / cover; }
+.foto-laura { background: #526b55 url("../asuntos/fotos/download (22).png") center / cover; }
 
 .foto-jose {
-    background: #718047 url("./Perfect Face - Jordan Barrett.png")
+    background: #718047 url("../asuntos/fotos/Perfect Face - Jordan Barrett.png")
         center / cover;
 }
 
-.foto-elena { background: #517247 url("./download (23) (1).png") center / cover; }
-.foto-luis { background: #386e4d url("./download (23).png") center / cover; }
+.foto-elena { background: #517247 url("../asuntos/fotos/download (23) (1).png") center / cover; }
+.foto-luis { background: #386e4d url("../asuntos/fotos/download (23).png") center / cover; }
 
 .foto-escritorio {
     background: #35493a
-        url("./icognito.png") center / cover;
+        url("../asuntos/fotos/icognito.png") center / cover;
 }
 .foto-montanas {
     background: #345443
-        url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+        url("../asuntos/fotos/depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
         center / cover;
 }
 
 .foto-publicacion-luis {
-    background: url("./Coolly Leaning Beside a Porsche.png") center / cover;
+    background: url("../asuntos/fotos/Coolly Leaning Beside a Porsche.png") center / cover;
     background-position: center 15%;
 }
 
 .foto-publicacion-laura {
-    background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+    background: url("../asuntos/fotos/depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
         center / cover;
 }
 
 .foto-publicacion-maria {
-    background: url("./Panam Palmer & V from Cyberpunk to GTAVI.png")
+    background: url("../asuntos/fotos/Panam Palmer & V from Cyberpunk to GTAVI.png")
         center / cover;
 }
 
 .fondo-montanas {
     background: #345443
-        url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+        url("../asuntos/fotos/depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
         center / cover;
 }
 
 .fondo-atardecer {
-    background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+    background: url("../asuntos/fotos/depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
         center / cover;
 }
 
 .fondo-urbano {
     background: #31583e
-        url("./Panam Palmer & V from Cyberpunk to GTAVI.png") center / cover;
+        url("../asuntos/fotos/Panam Palmer & V from Cyberpunk to GTAVI.png") center / cover;
 }
 
 .historia-laura {
-    background: url("./depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
+    background: url("../asuntos/fotos/depositphotos_534507998-stock-photo-sunset-adriatic-sea-croatia.png")
         center / cover;
 }
 
 .fondo-jose {
-    background: #718047 url("./Perfect Face - Jordan Barrett.png") center / cover;
+    background: #718047 url("../asuntos/fotos/Perfect Face - Jordan Barrett.png") center / cover;
 }
 
 .fondo-elena {
-    background: #517247 url("./download (23) (1).png") center / cover;
+    background: #517247 url("../asuntos/fotos/download (23) (1).png") center / cover;
 }
 
 .historia-luis {
-    background-image: url("./Coolly Leaning Beside a Porsche.png");
+    background-image: url("../asuntos/fotos/Coolly Leaning Beside a Porsche.png");
     background-position: center 15%;
 }
 
 .historia-carlos {
-    background-image: url("./rockstar.png");
+    background-image: url("../asuntos/fotos/rockstar.png");
 }
 
 /* AVATARES */
@@ -175,18 +175,18 @@ input { font-family: inherit; border: none; outline: none; }
     mask: var(--icono) center / contain no-repeat;
 }
 
-.icono-inicio { --icono: url("./home.png"); }
-.icono-amigos { --icono: url("./group-of-three-men-standing-side-by-side-hugging-each-other.png"); }
-.icono-video { --icono: url("./movie-clapper-open_83519.png"); }
-.icono-marketplace { --icono: url("./marketplace.png"); }
-.icono-notificaciones { --icono: url("./notification.png"); }
-.icono-publicar { --icono: url("./add-post.png"); }
-.icono-grupos { --icono: url("./crowd-of-users.png"); }
-.icono-eventos, .icono-regalo { --icono: url("./gift-box-with-a-bow.png"); }
-.icono-paginas { --icono: url("./movie-clapper-open_83519.png"); }
-.icono-calendario { --icono: url("./election-event-on-a-calendar-with-star-symbol_48732.png"); }
-.icono-configuracion { --icono: url("./settings.png"); }
-.icono-buscar { --icono: url("./search.png"); }
+.icono-inicio { --icono: url("../asuntos/iconos/home.png"); }
+.icono-amigos { --icono: url("../asuntos/iconos/group-of-three-men-standing-side-by-side-hugging-each-other.png"); }
+.icono-video { --icono: url("../asuntos/iconos/movie-clapper-open_83519.png"); }
+.icono-marketplace { --icono: url("../asuntos/iconos/marketplace.png"); }
+.icono-notificaciones { --icono: url("../asuntos/iconos/notification.png"); }
+.icono-publicar { --icono: url("../asuntos/iconos/add-post.png"); }
+.icono-grupos { --icono: url("../asuntos/iconos/crowd-of-users.png"); }
+.icono-eventos, .icono-regalo { --icono: url("../asuntos/iconos/gift-box-with-a-bow.png"); }
+.icono-paginas { --icono: url("../asuntos/iconos/movie-clapper-open_83519.png"); }
+.icono-calendario { --icono: url("../asuntos/iconos/election-event-on-a-calendar-with-star-symbol_48732.png"); }
+.icono-configuracion { --icono: url("../asuntos/iconos/settings.png"); }
+.icono-buscar { --icono: url("../asuntos/iconos/search.png"); }
 
 .icono-inline {
     width: 18px; height: 18px;
@@ -622,7 +622,7 @@ input { font-family: inherit; border: none; outline: none; }
 
 .fondo-cafe {
     background: #526b55
-        url("./download (22).png") center / cover;
+        url("../asuntos/fotos/download (22).png") center / cover;
 }
 
 /* Panel de notificaciones */

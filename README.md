@@ -19,3 +19,8 @@ Actualizacion 0.4.1  cambie el diseño de la pagina, los iconos tiene colores ll
 - Diseño adaptable de la página de inicio para móviles y tabletas.
 - Animaciones suaves en Inicio, Login y Perfil, respetando la preferencia de movimiento reducido.
 - Perfil actualizado con nuevos iconos, foto de perfil y mejoras visuales.
+
+## Actualización final 5.1
+
+- Proyecto reorganizado en carpetas de páginas, estilos, JavaScript y asuntos multimedia.
+- Las imágenes se separaron en `asuntos/fotos` y `asuntos/iconos`.

@@ -30,6 +30,25 @@ body {
     gap: 10px;
 }
 
+.enlaces-paginas {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.enlaces-paginas a {
+    color: #e8f1eb;
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+.enlaces-paginas a:hover,
+.enlaces-paginas .activo {
+    background: #26332a;
+    color: #35c46a;
+}
+
 .perfil-superior {
     display: block;
     width: 80px;
@@ -90,27 +109,27 @@ body {
 }
 
 .icono-inicio {
-    --icono: url("./home.png");
+    --icono: url("../asuntos/iconos/home.png");
 }
 
 .icono-amigos {
-    --icono: url("./group-of-three-men-standing-side-by-side-hugging-each-other.png");
+    --icono: url("../asuntos/iconos/group-of-three-men-standing-side-by-side-hugging-each-other.png");
 }
 
 .icono-video {
-    --icono: url("./movie-clapper-open_83519.png");
+    --icono: url("../asuntos/iconos/movie-clapper-open_83519.png");
 }
 
 .icono-marketplace {
-    --icono: url("./marketplace.png");
+    --icono: url("../asuntos/iconos/marketplace.png");
 }
 
 .icono-notificaciones {
-    --icono: url("./notification.png");
+    --icono: url("../asuntos/iconos/notification.png");
 }
 
 .icono-buscar {
-    --icono: url("./search.png");
+    --icono: url("../asuntos/iconos/search.png");
 }
 
 .icono-menu {
@@ -186,7 +205,7 @@ body {
     flex-shrink: 0;
 }
 
-.informacion h2 {
+.informacion h1 {
     font-size: 28px;
     color: #f27cab;
 }
@@ -324,14 +343,47 @@ main {
     margin-top: 0;
 }
 
+.caja h2 {
+    color: #f27cab;
+    margin: 0 0 12px;
+    font-size: 18px;
+}
+
+.lista-presentacion {
+    list-style: none;
+    margin: 15px 0;
+}
+
+.lista-presentacion li {
+    display: flex;
+    align-items: center;
+    min-height: 34px;
+    color: #e8f1eb;
+}
+
 .caja p {
     color: #e8f1eb;
     margin: 15px 0;
 }
 
-.crear-publicacion h3 {
+.crear-publicacion h2 {
     display: flex;
     align-items: center;
+}
+
+.encabezado-publicacion {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.encabezado-publicacion h2 {
+    margin: 0;
+}
+
+.encabezado-publicacion .hora {
+    margin: 0;
 }
 
 .crear-publicacion input {
@@ -364,6 +416,8 @@ main {
 
 .fotos img {
     width: 100%;
+    height: 120px;
+    object-fit: cover;
     border-radius: 5px;
     transition: transform 180ms ease, box-shadow 180ms ease;
 }
@@ -378,7 +432,7 @@ main {
 .publicacion {
     background:
         linear-gradient(rgba(16, 21, 18, 0.55), rgba(16, 21, 18, 0.55)),
-        url("./icognito.png") center / cover no-repeat;
+        url("../asuntos/fotos/icognito.png") center / cover no-repeat;
     color: #81e29e;
     padding: 70px 10px;
     text-align: center;
@@ -430,6 +484,17 @@ hr {
 
     .topbar {
         padding: 0 10px;
+        height: auto;
+        min-height: 64px;
+    }
+
+    .enlaces-paginas {
+        gap: 4px;
+    }
+
+    .enlaces-paginas a {
+        padding: 7px 6px;
+        font-size: 12px;
     }
 
     .menu-principal {

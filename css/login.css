@@ -15,6 +15,22 @@ body {
     padding: 20px;
 }
 
+.volver-inicio {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    color: #ffffff;
+    background: #26332a;
+    border-radius: 7px;
+    padding: 10px 14px;
+    text-decoration: none;
+}
+
+.volver-inicio:hover {
+    background: #35c46a;
+    color: #101512;
+}
+
 .contenedor-principal {
     display: flex;
     justify-content: space-between;

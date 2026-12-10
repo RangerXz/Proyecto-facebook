@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil</title>
+    <link rel="stylesheet" href="../css/perfil.css">
+</head>
+<body>
+
+    <header class="topbar">
+
+        <div class="topbar-izq">
+            <a href="./perfil.html" class="perfil-superior">
+                <img src="../asuntos/fotos/me.png" alt="Mi perfil">
+            </a>
+
+            <div class="buscador">
+                <span class="icono-png icono-buscar"></span>
+                <input type="search" placeholder="Buscar en Facebook">
+            </div>
+        </div>
+
+        <nav class="enlaces-paginas" aria-label="Navegación principal">
+            <a href="../index.html">Inicio</a>
+            <a href="./perfil.html" class="activo">Perfil</a>
+        </nav>
+
+    </header>
+
+    <section class="portada" aria-label="Portada del perfil">
+        <button>Editar portada</button>
+    </section>
+
+    <section class="perfil" aria-labelledby="nombre-perfil">
+
+        <img src="../asuntos/fotos/boy.png" class="foto-perfil" alt="Foto de perfil de Rafael">
+
+        <div class="informacion">
+            <h1 id="nombre-perfil">Rafael Leonidas Trujillo</h1>
+            <p>1.2 mil amigos</p>
+            <p><img class="icono-perfil" src="../asuntos/iconos/monitor.png" alt=""> Programador junior</p>
+        </div>
+
+        <div class="botones">
+            <button class="verde">+ Agregar historia</button>
+            <button>Editar perfil</button>
+        </div>
+
+    </section>
+
+    <nav class="navegacion-perfil">
+        <a href="#">Publicaciones</a>
+        <a href="#">Información</a>
+        <a href="#">Amigos</a>
+        <a href="#">Fotos</a>
+        <a href="#">Videos</a>
+    </nav>
+
+    <main>
+
+        <aside class="izquierda" aria-label="Información del perfil">
+
+            <section class="caja presentacion">
+                <h2>Presentación</h2>
+
+                <ul class="lista-presentacion">
+                    <li><img class="icono-perfil" src="../asuntos/iconos/monitor.png" alt="">Programador junior</li>
+                    <li>📍 República Dominicana</li>
+                    <li><img class="icono-perfil" src="../asuntos/iconos/world-wide-web.png" alt="">Desarrollo web</li>
+                    <li><img class="icono-perfil" src="../asuntos/iconos/star.png" alt="">HTML, CSS y JavaScript</li>
+                </ul>
+
+                <button>Editar detalles</button>
+            </section>
+
+            <section class="caja fotos-perfil" aria-labelledby="titulo-fotos">
+                <h2 id="titulo-fotos">Fotos</h2>
+
+                <div class="fotos">
+                    <img src="../asuntos/fotos/Coding _ computer science _ Code aesthetic.jpg" alt="Programación y tecnología">
+                    <img src="../asuntos/fotos/coding vibes.jpg" alt="Ambiente de programación">
+                    <img src="../asuntos/fotos/programing junior.jpg" alt="Programador junior">
+                    <img src="../asuntos/fotos/programing senior.jpg" alt="Programador senior">
+                    <img src="../asuntos/fotos/programing.jpg" alt="Desarrollo de software">
+                    <img src="../asuntos/fotos/Startup dev 💻.jpg" alt="Desarrollo de una startup">
+                </div>
+            </section>
+
+        </aside>
+
+        <section class="derecha" aria-label="Publicaciones del perfil">
+
+            <section class="caja crear-publicacion" aria-labelledby="titulo-crear-publicacion">
+                <h2 id="titulo-crear-publicacion"><img class="icono-perfil" src="../asuntos/iconos/add-post.png" alt="">Crear publicación</h2>
+
+                <input type="text"
+                placeholder="¿Qué estás pensando, Rafael?">
+
+                <hr>
+
+                <p><img class="icono-perfil" src="../asuntos/iconos/pic.png" alt=""> Foto/video</p>
+            </section>
+
+            <article class="caja publicacion-completa">
+
+                <header class="encabezado-publicacion">
+                    <h2>Rafael Leonidas Trujillo</h2>
+                    <p class="hora">Hace 2 horas</p>
+                </header>
+
+                <p>
+                    Bienvenidos a mi perfil,
+                    Compartiendo mis proyectos
+                    y aprendiendo cada día más.
+                </p>
+
+                <div class="publicacion">
+                    <h2>HTML · CSS · JAVASCRIPT</h2>
+                    <p>CREANDO EL FUTURO WEB</p>
+                </div>
+
+                <p class="resumen-reacciones">
+                    <img src="../asuntos/iconos/heart.png" alt=""> 125 Me gusta ·
+                    <img src="../asuntos/iconos/chatting.png" alt=""> 18 comentarios
+                </p>
+
+                <hr>
+
+                <div class="acciones-publicacion">
+                    <button><img src="../asuntos/iconos/heart.png" alt=""> Me gusta</button>
+                    <button><img src="../asuntos/iconos/chatting.png" alt=""> Comentar</button>
+                    <button><img src="../asuntos/iconos/send.png" alt=""> Compartir</button>
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
